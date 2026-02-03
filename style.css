@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background: antiquewhite;
+}
+
+/* ================= SHAPES BACKGROUND ================= */
+
+.circles-background {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+}
+
+.shape {
+    position: absolute;
+    opacity: .25;
+    animation: float 18s linear infinite alternate;
+}
+
+/* diamond */
+
+.d1 {
+    width: 120px;
+    height: 120px;
+    background: #93c5fd;
+    top: 15%;
+    left: 20%;
+    transform: rotate(45deg);
+}
+
+/* square */
+
+.d2 {
+    width: 80px;
+    height: 80px;
+    background: #fca5a5;
+    top: 65%;
+    left: 18%;
+    animation-duration: 22s;
+}
+
+/* rectangle bar */
+
+.d3 {
+    width: 200px;
+    height: 40px;
+    background: #86efac;
+    top: 40%;
+    left: 65%;
+    animation-duration: 26s;
+}
+
+/* thin bar */
+
+.d4 {
+    width: 160px;
+    height: 18px;
+    background: #fde68a;
+    top: 80%;
+    left: 70%;
+    animation-duration: 20s;
+}
+
+@keyframes float {
+    from {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    to {
+        transform: translateY(-120px) rotate(25deg);
+    }
+}
+
+/* ================= CARD ================= */
+
+.card {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: lightsalmon;
+    padding: 35px 50px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .3);
+}
+
+/* ================= BUTTON ================= */
+
+button {
+    padding: 14px 35px;
+    font-size: 18px;
+    border: none;
+    border-radius: 25px;
+    background: #ff7f50;
+    color: white;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: #ff4500;
+    box-shadow: 0 0 15px #ff7f50;
+    transform: scale(1.1);
+}
+
+/* ================= TEXT ================= */
+
+#loc {
+    margin-top: 25px;
+    font-size: 20px;
+    font-weight: bold;
+}

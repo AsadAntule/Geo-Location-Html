@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geo Location</title>
+
+
+</head>
+
+<body>
+
+    <div class="circles-background">
+        <div class="shape d1"></div>
+        <div class="shape d2"></div>
+        <div class="shape d3"></div>
+        <div class="shape d4"></div>
+    </div>
+
+    <div class="card">
+        <button onclick="getLocation()">Show My Location</button>
+        <p id="loc"></p>
+    </div>
+
+    <script>
+        function getLocation() {
+            navigator.geolocation.getCurrentPosition(function (position) {
+                document.getElementById("loc").innerHTML =
+                    "Latitude: " + position.coords.latitude +
+                    "<br>Longitude: " + position.coords.longitude;
+            });
+        }
+    </script>
+
+</body>
+<link rel="stylesheet" href="style.css">
+
+</html>
